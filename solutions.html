@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>โซลูชัน - NETCORE</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            background: 'var(--background)',
+            foreground: 'var(--foreground)',
+            card: 'var(--card)',
+            'card-foreground': 'var(--card-foreground)',
+            primary: 'var(--primary)',
+            'primary-foreground': 'var(--primary-foreground)',
+            secondary: 'var(--secondary)',
+            'secondary-foreground': 'var(--secondary-foreground)',
+            muted: 'var(--muted)',
+            'muted-foreground': 'var(--muted-foreground)',
+            accent: 'var(--accent)',
+            'accent-foreground': 'var(--accent-foreground)',
+            border: 'var(--border)',
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-background text-foreground font-sans antialiased">
+  <!-- Navigation Component -->
+  <div id="navbar-placeholder"></div>
+
+  <!-- Header -->
+  <div class="mt-16 relative text-white py-20 px-4 bg-cover bg-center" style="background-image: url('public/data-center-server-racks.jpg');">
+    <div class="absolute inset-0 bg-black/80"></div>
+    <div class="relative max-w-7xl mx-auto">
+      <h1 class="text-5xl md:text-6xl font-bold mb-4">โซลูชัน</h1>
+      <p class="text-xl text-gray-300">โซลูชันเครือข่ายที่ตอบโจทย์ทุกธุรกิจ</p>
+    </div>
+  </div>
+
+  <!-- Solutions -->
+  <div class="max-w-7xl mx-auto px-4 py-20">
+    <div class="space-y-24">
+      <!-- Solution 1 -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <div class="flex items-center gap-4 mb-6">
+            <div class="bg-primary text-primary-foreground p-4">
+              <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
+              </svg>
+            </div>
+            <h2 class="text-4xl font-bold">Enterprise Solutions</h2>
+          </div>
+          <p class="text-lg text-muted-foreground mb-6 leading-relaxed">โซลูชันเครือข่ายระดับองค์กรที่ครบวงจร รองรับการทำงานขนาดใหญ่</p>
+          <ul class="space-y-3 mb-8">
+            <li class="flex items-center gap-3"><div class="w-2 h-2 bg-primary"></div><span class="text-lg">High-availability infrastructure</span></li>
+            <li class="flex items-center gap-3"><div class="w-2 h-2 bg-primary"></div><span class="text-lg">Redundant network design</span></li>
+            <li class="flex items-center gap-3"><div class="w-2 h-2 bg-primary"></div><span class="text-lg">Advanced routing protocols</span></li>
+            <li class="flex items-center gap-3"><div class="w-2 h-2 bg-primary"></div><span class="text-lg">Centralized management</span></li>
+          </ul>
+          <button class="bg-primary text-primary-foreground px-8 py-4 font-bold hover:bg-secondary hover:text-secondary-foreground transition-colors">เรียนรู้เพิ่มเติม</button>
+        </div>
+        <div>
+          <div class="border-4 border-border overflow-hidden">
+            <img src="public/enterprise-network-datacenter.jpg" alt="Enterprise Solutions" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+          </div>
+        </div>
+      </div>
+
+      <!-- Solution 2 -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center lg:flex-row-reverse">
+        <div class="lg:order-2">
+          <div class="flex items-center gap-4 mb-6">
+            <div class="bg-primary text-primary-foreground p-4">
+              <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"></path>
+              </svg>
+            </div>
+            <h2 class="text-4xl font-bold">Data Center Networking</h2>
+          </div>
+          <p class="text-lg text-muted-foreground mb-6 leading-relaxed">โครงสร้างเครือข่ายสำหรับศูนย์ข้อมูลที่มีประสิทธิภาพสูง</p>
+          <ul class="space-y-3 mb-8">
+            <li class="flex items-center gap-3"><div class="w-2 h-2 bg-primary"></div><span class="text-lg">Low-latency switching</span></li>
+            <li class="flex items-center gap-3"><div class="w-2 h-2 bg-primary"></div><span class="text-lg">Spine-leaf architecture</span></li>
+            <li class="flex items-center gap-3"><div class="w-2 h-2 bg-primary"></div><span class="text-lg">Network virtualization</span></li>
+            <li class="flex items-center gap-3"><div class="w-2 h-2 bg-primary"></div><span class="text-lg">100G connectivity</span></li>
+          </ul>
+          <button class="bg-primary text-primary-foreground px-8 py-4 font-bold hover:bg-secondary hover:text-secondary-foreground transition-colors">เรียนรู้เพิ่มเติม</button>
+        </div>
+        <div class="lg:order-1">
+          <div class="border-4 border-border overflow-hidden">
+            <img src="public/data-center-server-racks.jpg" alt="Data Center Networking" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+          </div>
+        </div>
+      </div>
+
+      <!-- Solution 3 -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <div class="flex items-center gap-4 mb-6">
+            <div class="bg-primary text-primary-foreground p-4">
+              <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071c3.904-3.905 10.236-3.905 14.141 0M1.394 9.393c5.857-5.857 15.355-5.857 21.213 0"></path>
+              </svg>
+            </div>
+            <h2 class="text-4xl font-bold">ISP Solutions</h2>
+          </div>
+          <p class="text-lg text-muted-foreground mb-6 leading-relaxed">โซลูชันสำหรับผู้ให้บริการอินเทอร์เน็ต</p>
+          <ul class="space-y-3 mb-8">
+            <li class="flex items-center gap-3"><div class="w-2 h-2 bg-primary"></div><span class="text-lg">Carrier-grade equipment</span></li>
+            <li class="flex items-center gap-3"><div class="w-2 h-2 bg-primary"></div><span class="text-lg">MPLS & BGP support</span></li>
+            <li class="flex items-center gap-3"><div class="w-2 h-2 bg-primary"></div><span class="text-lg">Traffic shaping</span></li>
+            <li class="flex items-center gap-3"><div class="w-2 h-2 bg-primary"></div><span class="text-lg">Billing integration</span></li>
+          </ul>
+          <button class="bg-primary text-primary-foreground px-8 py-4 font-bold hover:bg-secondary hover:text-secondary-foreground transition-colors">เรียนรู้เพิ่มเติม</button>
+        </div>
+        <div>
+          <div class="border-4 border-border overflow-hidden">
+            <img src="public/isp-network-infrastructure.jpg" alt="ISP Solutions" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+          </div>
+        </div>
+      </div>
+
+      <!-- Solution 4 -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center lg:flex-row-reverse">
+        <div class="lg:order-2">
+          <div class="flex items-center gap-4 mb-6">
+            <div class="bg-primary text-primary-foreground p-4">
+              <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+              </svg>
+            </div>
+            <h2 class="text-4xl font-bold">SMB Solutions</h2>
+          </div>
+          <p class="text-lg text-muted-foreground mb-6 leading-relaxed">โซลูชันสำหรับธุรกิจขนาดกลางและขนาดเล็ก</p>
+          <ul class="space-y-3 mb-8">
+            <li class="flex items-center gap-3"><div class="w-2 h-2 bg-primary"></div><span class="text-lg">Cost-effective solutions</span></li>
+            <li class="flex items-center gap-3"><div class="w-2 h-2 bg-primary"></div><span class="text-lg">Easy deployment</span></li>
+            <li class="flex items-center gap-3"><div class="w-2 h-2 bg-primary"></div><span class="text-lg">Cloud management</span></li>
+            <li class="flex items-center gap-3"><div class="w-2 h-2 bg-primary"></div><span class="text-lg">Scalable architecture</span></li>
+          </ul>
+          <button class="bg-primary text-primary-foreground px-8 py-4 font-bold hover:bg-secondary hover:text-secondary-foreground transition-colors">เรียนรู้เพิ่มเติม</button>
+        </div>
+        <div class="lg:order-1">
+          <div class="border-4 border-border overflow-hidden">
+            <img src="public/placeholder.svg" alt="SMB Solutions" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA Section -->
+  <div class="bg-primary text-primary-foreground py-20 px-4">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-4xl md:text-5xl font-bold mb-6">พร้อมที่จะยกระดับเครือข่ายของคุณ?</h2>
+      <p class="text-xl mb-8 text-gray-300">ปรึกษาผู้เชี่ยวชาญของเราเพื่อหาโซลูชันที่เหมาะสมที่สุด</p>
+      <a href="contact.html" class="inline-block bg-white text-black px-10 py-4 text-lg font-bold hover:bg-gray-200 transition-colors">ติดต่อเรา</a>
+    </div>
+  </div>
+
+  <!-- Footer Component -->
+  <div id="footer-placeholder"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

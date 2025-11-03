@@ -1,0 +1,44 @@
+<!-- Navigation -->
+<nav class="fixed top-0 left-0 right-0 z-50 bg-background border-b border-border">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center h-16">
+      <!-- Logo -->
+      <a href="index.html" class="flex items-center gap-2">
+        <div class="w-10 h-10 bg-primary flex items-center justify-center">
+          <span class="text-primary-foreground font-bold text-xl font-mono">N</span>
+        </div>
+        <span class="text-xl font-bold tracking-tight">NETCORE</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <div class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="text-sm font-medium hover:text-primary transition-colors">หน้าแรก</a>
+        <a href="products.html" class="text-sm font-medium hover:text-primary transition-colors">ผลิตภัณฑ์</a>
+        <a href="solutions.html" class="text-sm font-medium hover:text-primary transition-colors">โซลูชัน</a>
+        <a href="about.html" class="text-sm font-medium hover:text-primary transition-colors">เกี่ยวกับเรา</a>
+        <a href="contact.html" class="text-sm font-medium hover:text-primary transition-colors">ติดต่อ</a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" class="md:hidden p-2 hover:bg-muted transition-colors">
+        <svg id="menu-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+        <svg id="close-icon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden md:hidden border-t border-border bg-background">
+    <div class="px-4 py-4 space-y-3">
+      <a href="index.html" class="block py-2 text-sm font-medium hover:text-primary transition-colors">หน้าแรก</a>
+      <a href="products.html" class="block py-2 text-sm font-medium hover:text-primary transition-colors">ผลิตภัณฑ์</a>
+      <a href="solutions.html" class="block py-2 text-sm font-medium hover:text-primary transition-colors">โซลูชัน</a>
+      <a href="about.html" class="block py-2 text-sm font-medium hover:text-primary transition-colors">เกี่ยวกับเรา</a>
+      <a href="contact.html" class="block py-2 text-sm font-medium hover:text-primary transition-colors">ติดต่อ</a>
+    </div>
+  </div>
+</nav>

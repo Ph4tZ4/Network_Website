@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>เกี่ยวกับเรา - NETCORE</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            background: 'var(--background)',
+            foreground: 'var(--foreground)',
+            card: 'var(--card)',
+            'card-foreground': 'var(--card-foreground)',
+            primary: 'var(--primary)',
+            'primary-foreground': 'var(--primary-foreground)',
+            secondary: 'var(--secondary)',
+            'secondary-foreground': 'var(--secondary-foreground)',
+            muted: 'var(--muted)',
+            'muted-foreground': 'var(--muted-foreground)',
+            accent: 'var(--accent)',
+            'accent-foreground': 'var(--accent-foreground)',
+            border: 'var(--border)',
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-background text-foreground font-sans antialiased">
+  <!-- Navigation Component -->
+  <div id="navbar-placeholder"></div>
+
+  <!-- Header -->
+  <div class="mt-16 relative text-white py-20 px-4 bg-cover bg-center" style="background-image: url('public/enterprise-network-datacenter.jpg');">
+    <div class="absolute inset-0 bg-black/80"></div>
+    <div class="relative max-w-7xl mx-auto">
+      <h1 class="text-5xl md:text-6xl font-bold mb-4">เกี่ยวกับเรา</h1>
+      <p class="text-xl text-gray-300">ผู้นำด้านโซลูชันเครือข่ายระดับองค์กร</p>
+    </div>
+  </div>
+
+  <!-- Story -->
+  <div class="max-w-7xl mx-auto px-4 py-20">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-20">
+      <div>
+        <h2 class="text-4xl font-bold mb-6">เรื่องราวของเรา</h2>
+        <div class="space-y-4 text-lg text-muted-foreground leading-relaxed">
+          <p>NETCORE ก่อตั้งขึ้นในปี 2010 ด้วยวิสัยทัศน์ในการมอบโซลูชันเครือข่ายที่มีคุณภาพสูง และเข้าถึงได้สำหรับทุกองค์กร</p>
+          <p>เราเชื่อว่าเครือข่ายที่ดีคือรากฐานสำคัญของธุรกิจดิจิทัล ด้วยประสบการณ์กว่า 15 ปี เราได้พัฒนาผลิตภัณฑ์และบริการที่ตอบโจทย์ความต้องการที่หลากหลาย</p>
+          <p>วันนี้ NETCORE เป็นที่ไว้วางใจจากองค์กรชั้นนำกว่า 500 แห่ง และยังคงมุ่งมั่นพัฒนาเทคโนโลยีใหม่ๆ อย่างต่อเนื่อง</p>
+        </div>
+      </div>
+      <div class="border-4 border-border overflow-hidden">
+        <img src="public/placeholder.svg" alt="NETCORE Team" class="w-full h-full object-cover">
+      </div>
+    </div>
+
+    <!-- Values -->
+    <div class="mb-20">
+      <h2 class="text-4xl font-bold text-center mb-12">ค่านิยมของเรา</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-card border-2 border-border p-8 text-center hover:border-primary transition-all hover:-translate-y-2 duration-300">
+          <div class="flex justify-center mb-4">
+            <div class="bg-primary text-primary-foreground p-4">
+              <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path>
+              </svg>
+            </div>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Excellence</h3>
+          <p class="text-muted-foreground leading-relaxed">มุ่งมั่นสู่ความเป็นเลิศในทุกผลิตภัณฑ์และบริการ</p>
+        </div>
+        <div class="bg-card border-2 border-border p-8 text-center hover:border-primary transition-all hover:-translate-y-2 duration-300">
+          <div class="flex justify-center mb-4">
+            <div class="bg-primary text-primary-foreground p-4">
+              <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path>
+              </svg>
+            </div>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Customer Focus</h3>
+          <p class="text-muted-foreground leading-relaxed">ลูกค้าคือศูนย์กลางของทุกสิ่งที่เราทำ</p>
+        </div>
+        <div class="bg-card border-2 border-border p-8 text-center hover:border-primary transition-all hover:-translate-y-2 duration-300">
+          <div class="flex justify-center mb-4">
+            <div class="bg-primary text-primary-foreground p-4">
+              <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+              </svg>
+            </div>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Innovation</h3>
+          <p class="text-muted-foreground leading-relaxed">นำเสนอเทคโนโลยีใหม่ๆ อย่างต่อเนื่อง</p>
+        </div>
+        <div class="bg-card border-2 border-border p-8 text-center hover:border-primary transition-all hover:-translate-y-2 duration-300">
+          <div class="flex justify-center mb-4">
+            <div class="bg-primary text-primary-foreground p-4">
+              <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path>
+              </svg>
+            </div>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Growth</h3>
+          <p class="text-muted-foreground leading-relaxed">เติบโตไปพร้อมกับความสำเร็จของลูกค้า</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Timeline -->
+    <div>
+      <h2 class="text-4xl font-bold text-center mb-12">เส้นทางของเรา</h2>
+      <div class="max-w-4xl mx-auto">
+        <div class="space-y-8">
+          <div class="flex gap-8 items-center">
+            <div class="flex-shrink-0 w-24 text-right"><span class="text-3xl font-bold">2010</span></div>
+            <div class="flex-shrink-0 w-4 h-4 bg-primary"></div>
+            <div class="flex-1 bg-card border-2 border-border p-6"><p class="text-lg">ก่อตั้งบริษัท NETCORE</p></div>
+          </div>
+          <div class="flex gap-8 items-center">
+            <div class="flex-shrink-0 w-24 text-right"><span class="text-3xl font-bold">2013</span></div>
+            <div class="flex-shrink-0 w-4 h-4 bg-primary"></div>
+            <div class="flex-1 bg-card border-2 border-border p-6"><p class="text-lg">เปิดตัวผลิตภัณฑ์ RouterOS แรก</p></div>
+          </div>
+          <div class="flex gap-8 items-center">
+            <div class="flex-shrink-0 w-24 text-right"><span class="text-3xl font-bold">2016</span></div>
+            <div class="flex-shrink-0 w-4 h-4 bg-primary"></div>
+            <div class="flex-1 bg-card border-2 border-border p-6"><p class="text-lg">ขยายสู่ตลาดระดับภูมิภาค</p></div>
+          </div>
+          <div class="flex gap-8 items-center">
+            <div class="flex-shrink-0 w-24 text-right"><span class="text-3xl font-bold">2019</span></div>
+            <div class="flex-shrink-0 w-4 h-4 bg-primary"></div>
+            <div class="flex-1 bg-card border-2 border-border p-6"><p class="text-lg">เปิดศูนย์วิจัยและพัฒนา</p></div>
+          </div>
+          <div class="flex gap-8 items-center">
+            <div class="flex-shrink-0 w-24 text-right"><span class="text-3xl font-bold">2022</span></div>
+            <div class="flex-shrink-0 w-4 h-4 bg-primary"></div>
+            <div class="flex-1 bg-card border-2 border-border p-6"><p class="text-lg">ครบ 500 องค์กรที่ไว้วางใจ</p></div>
+          </div>
+          <div class="flex gap-8 items-center">
+            <div class="flex-shrink-0 w-24 text-right"><span class="text-3xl font-bold">2025</span></div>
+            <div class="flex-shrink-0 w-4 h-4 bg-primary"></div>
+            <div class="flex-1 bg-card border-2 border-border p-6"><p class="text-lg">ผู้นำด้านเครือข่ายในภูมิภาค</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Team CTA -->
+  <div class="bg-muted py-20 px-4">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-4xl font-bold mb-6">ร่วมงานกับเรา</h2>
+      <p class="text-xl text-muted-foreground mb-8">เรากำลังมองหาผู้ที่มีความสามารถมาร่วมทีม</p>
+      <button class="bg-primary text-primary-foreground px-10 py-4 text-lg font-bold hover:bg-secondary hover:text-secondary-foreground transition-colors">ดูตำแหน่งงาน</button>
+    </div>
+  </div>
+
+  <!-- Footer Component -->
+  <div id="footer-placeholder"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
